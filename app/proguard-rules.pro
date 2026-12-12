@@ -1,0 +1,6 @@
+-keepattributes Signature,InnerClasses,EnclosingMethod
+-keep class dev.jdtech.mpv.** { *; }
+-keep class androidx.biometric.** { *; }
+-keep class com.nexaplay.video.** { *; }
+-keepclasseswithmembernames class * { native <methods>; }
+-dontwarn dev.jdtech.mpv.**
